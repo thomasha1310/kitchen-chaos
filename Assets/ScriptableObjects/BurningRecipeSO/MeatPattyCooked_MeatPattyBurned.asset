@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a01185c9bc1f4734da98095c62bd03fc, type: 3}
+  m_Name: MeatPattyCooked_MeatPattyBurned
+  m_EditorClassIdentifier: 
+  input: {fileID: 11400000, guid: 39a2972750d64e244a4b4be12df0226b, type: 2}
+  output: {fileID: 11400000, guid: 9d5064215501c9940b17eef1a7265e7b, type: 2}
+  burningTimerMax: 5
